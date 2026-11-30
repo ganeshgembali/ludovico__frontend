@@ -7,7 +7,7 @@ import { useAuth } from "../../hooks/useAuth";
 import "./VerifyEmail.css";
 
 const OTP_LENGTH = 6;
-const RESEND_TIME = 30;
+const RESEND_TIME = 60;
 
 const VerifyEmail = () => {
   const navigate = useNavigate();
