@@ -559,6 +559,14 @@ const Home = () => {
               }
               onClick={() => setTemperature("hot")}
             >
+              {temperature === "hot" && (
+                <img
+                  src="/processing-bar-image.svg"
+                  alt=""
+                  className="temperature-mascot"
+                />
+              )}
+
               <Coffee size={14} />
               <span>HOT</span>
             </button>
@@ -572,6 +580,14 @@ const Home = () => {
               }
               onClick={() => setTemperature("cold")}
             >
+              {temperature === "cold" && (
+                <img
+                  src="/processing-bar-image.svg"
+                  alt=""
+                  className="temperature-mascot"
+                />
+              )}
+
               <span className="cold-symbol">✳</span>
               <span>COLD</span>
             </button>
